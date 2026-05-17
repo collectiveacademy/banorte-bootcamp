@@ -3,18 +3,18 @@ layout: home
 
 hero:
   name: "Leading with AI"
-  text: "Walmart Workshop"
+  text: "Taller Banorte"
   tagline: "De la IA productiva al liderazgo estratégico con datos."
   actions:
     - theme: brand
-      text: Ir al workshop →
-      link: /leading-with-ai-walmart
+      text: Ir al taller →
+      link: /taller/
 
 features:
-  - title: AI Literacy para Líderes
+  - title: AI Literacy para líderes
     details: Entiende cómo funcionan los LLMs, por qué el contexto importa y qué modelo usar según el tipo de tarea.
-  - title: Del Dato a la Decisión
+  - title: Del dato a la decisión
     details: Aprende a formular preguntas estratégicas, construir hipótesis y evaluar evidencia antes de actuar.
-  - title: Presentación de Hallazgos
-    details: Cierra el workshop con una plantilla para presentar evidencia, nivel de confianza y límites del análisis.
+  - title: Agente analista de datos
+    details: Convierte el CSV original y el descubrimiento del taller en un agente de Copilot para explorar nuevas preguntas.
 ---

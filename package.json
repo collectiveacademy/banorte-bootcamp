@@ -1,7 +1,7 @@
 {
-  "name": "leading-with-ai-walmart",
+  "name": "leading-with-ai-banorte",
   "version": "1.0.0",
-  "description": "Workshop: Leading with AI – Walmart",
+  "description": "Taller: Leading with AI – Banorte",
   "main": "index.js",
   "directories": {
     "doc": "docs"
